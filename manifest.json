@@ -4,7 +4,7 @@
   "description": "Join Church At Guntur's online meetings, Telugu audio Bible, Christian songs, and weekly programs.",
   "id": "/church/",
   "start_url": "/church/app",
-  "scope": "/",
+  "scope": "/church/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#0B1023",

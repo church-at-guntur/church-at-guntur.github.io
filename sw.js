@@ -1,7 +1,7 @@
-const VERSION = 'v2.0.1';
+const VERSION = 'v2.0.2';
 const CACHE_PREFIX = 'church-guntur-';
 const CACHE_NAME = `${CACHE_PREFIX}${VERSION}`;
-const SCOPE_PATH = '/';
+const SCOPE_PATH = '/church/';
 const OFFLINE_FALLBACK = '/church/';
 
 // Core app shell. Missing files are skipped, so one 404 will not break install.
@@ -61,10 +61,6 @@ const APP_SHELL = [
 
   '/church/assets/webfonts/fa-solid-900.woff2',
 
-  '/online/CM',
-  '/online/BS',
-  '/online/SM',
-  '/online/YM',
 ];
 
 /* ---------- Install: precache the app shell ---------- */
