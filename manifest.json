@@ -1,0 +1,45 @@
+{
+  "name": "Church At Guntur",
+  "short_name": "Church Guntur",
+  "description": "Join Church At Guntur's online meetings, Telugu audio Bible, Christian songs, and weekly programs.",
+  "id": "/church/",
+  "start_url": "/church/app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#293B66",
+  "theme_color": "#293B66",
+  "lang": "en",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/church/assets/icons/main/Icon192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/church/assets/icons/main/Icon512.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Telugu Audio Bible",
+      "short_name": "Bible",
+      "url": "/church/#bible"
+    },
+    {
+      "name": "Songs",
+      "short_name": "Songs",
+      "url": "/church/#songs"
+    },
+    {
+      "name": "Church Programs",
+      "short_name": "Programs",
+      "url": "/church/#programs"
+    }
+  ]
+}
