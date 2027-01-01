@@ -165,7 +165,7 @@ function openWhatsApp(meetingType, link) {
 // Service worker registration
 if ('serviceWorker' in navigator) {
     window.addEventListener('load', () => {
-        navigator.serviceWorker.register('/church/sw.js')
+        navigator.serviceWorker.register('/sw.js')
             .then(reg => console.log('ServiceWorker scope:', reg.scope))
             .catch(err => console.log('ServiceWorker registration failed:', err));
     });

@@ -244,6 +244,7 @@ hr {
     border-radius: 50%;
     transition: background-color 0.2s;
     margin-right: 1rem;
+    /* Added margin-right */
 }
 
 .menu-button:hover {
