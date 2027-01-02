@@ -29,17 +29,17 @@
     {
       "name": "Telugu Audio Bible",
       "short_name": "Bible",
-      "url": "/church/#bible"
+      "url": "/church/app#bible"
     },
     {
       "name": "Songs",
       "short_name": "Songs",
-      "url": "/church/#songs"
+      "url": "/church/app#songs"
     },
     {
       "name": "Church Programs",
       "short_name": "Programs",
-      "url": "/church/#programs"
+      "url": "/church/app#programs"
     }
   ]
 }
