@@ -7,6 +7,7 @@ const OFFLINE_FALLBACK = '/church/';
 // Core app shell. Missing files are skipped, so one 404 will not break install.
 const APP_SHELL = [
   '/church/',
+  '/church/app',
   '/church/install-app',
   '/church/assets/manifest.json',
 
