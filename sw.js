@@ -1,4 +1,4 @@
-const VERSION = 'v2.0.2';
+const VERSION = 'v2.1.2';
 const CACHE_PREFIX = 'church-guntur-';
 const CACHE_NAME = `${CACHE_PREFIX}${VERSION}`;
 const SCOPE_PATH = '/church/';
