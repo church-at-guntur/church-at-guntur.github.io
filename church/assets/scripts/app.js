@@ -150,7 +150,7 @@ function generateExpirableLink(meetingType) {
 // Share via the Web Share API
 function openWhatsApp(meetingType, link) {
     const meetingName = meetingType.replace(/-/g, ' ');
-    const message = `${link}\nJoin for the *${meetingName}* at 8pm.`;
+    const message = `Join the *${meetingName}* at 8pm.\n ${link}\n\n${meetingName} starts at 8:00pm`;
 
     if (navigator.share) {
         navigator.share({
@@ -159,7 +159,7 @@ function openWhatsApp(meetingType, link) {
         }).catch(error => {
             console.error('Error sharing:', error);
         });
-    }
+    } 
 }
 
 // Service worker registration
